@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Astra: A Live Galaxy View</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="sky"></canvas>
+
+  <header id="title-bar">
+    <h1>Astra: A Live Galaxy View</h1>
+    <p>The real sky above you, right now. Drag to look around. Click a light to learn its name.</p>
+  </header>
+
+  <div id="status" class="badge"></div>
+
+  <div id="loc-banner" class="banner">
+    <span class="loc-text">Waiting for location…</span>
+    <button id="retry-location">Try again</button>
+  </div>
+
+  <div id="loading">
+    <div class="spinner"></div>
+    <p>Finding your place in the universe…</p>
+  </div>
+
+  <div id="info-panel" class="panel">
+    <button id="info-close" aria-label="Close">×</button>
+    <h2 id="info-name">—</h2>
+    <p id="info-detail"></p>
+    <p id="info-fact"></p>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
