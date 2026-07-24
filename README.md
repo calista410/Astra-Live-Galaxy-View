@@ -39,27 +39,4 @@ then open http://localhost:8000.
 - `js/main.js` -- wires it all together: the render loop, drag/click
   interaction, scroll-to-zoom, and the info panel.
 
-## Where this stands against the original plan
 
-Implemented: research/pick an approach (done from-scratch instead of a
-library), geolocation + time, single-star sanity check (Polaris should sit
-near your latitude in altitude, due north), full sky render, drag-to-look,
-clickable star info, and a dark celestial style.
-
-Still yours to do (per the proposal's own task 8):
-- **Verify accuracy**: open it from a couple of real locations/times and
-  compare against a stargazing app (e.g. Stellarium or Sky Guide). The
-  Keplerian formulas here are "low precision" (~1° for planets) -- good
-  enough to feel real, not survey-grade.
-- **Deploy it**: any static host works since there's no build step --
-  GitHub Pages, Netlify, or Vercel (drag-and-drop the folder).
-- **Reflect**: what surprised you about the coordinate math, what you'd
-  swap for a real ephemeris library if you did this again, etc.
-
-## Ideas if you want to keep going
-
-- Swap the hand-rolled orbital math for a proper library (e.g.
-  `astronomy-engine`) for higher precision and easy addition of eclipses/rise-
-  set times.
-- Add a time-scrub control to fast-forward/rewind and watch the sky move.
-- Add constellation lines by grouping stars and drawing connecting segments.
